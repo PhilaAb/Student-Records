@@ -1,0 +1,6 @@
+body { background: #f6f7f9; font-family: system-ui, Arial, sans-serif; }
+th { cursor: pointer; white-space: nowrap; user-select: none; }
+th:hover, th:focus { background: #e3ebe6; outline: none; }
+th.asc::after  { content: " \25B2"; font-size: .7em; }
+th.desc::after { content: " \25BC"; font-size: .7em; }
+.gpa-box { background: #17493a; color: #fff; padding: .6rem 1rem; border-radius: 6px; }
